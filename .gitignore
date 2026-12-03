@@ -1,0 +1,12 @@
+# build output
+image/_releases/
+image/work/
+image/output/
+image/cache/
+image/ccache/
+image/linux-bin/
+loader/bin/
+loader/build/
+__pycache__/
+*.pyc
+build.log
